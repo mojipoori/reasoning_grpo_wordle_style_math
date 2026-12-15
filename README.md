@@ -1,5 +1,5 @@
 # reasoning_grpo_wordle_style
 
-- Fine-tuning small language models (including Qwen3-1.7B) using Group Relative Policy Optimization (GRPO) with low-rank adaptation techniques, assessing distilled SLMs' reasoning capabilities on math problems, and evaluating their ability to generalize this knowledge to different and potentially unseen tasks.
+- Fine-tuning small language models (including Qwen3-1.7B) using Group Relative Policy Optimization (GRPO) with low-rank adaptation techniques, assessing distilled SLMs' reasoning capabilities on math problems, and evaluating their ability to generalize the capability to different and potentially unseen tasks.
 
 - Exploring GRPO's limitations, such as diversity (mode) collapse, and investigating solutions for mitigating the problem.
